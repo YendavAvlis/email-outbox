@@ -5,7 +5,7 @@ async function main(){
         data: {
             subject: "Testing Email",
             recipient: "vadneysilva@hotmail.com",
-            body: "This is a testing email..."
+            body: "This is the third emailll...."
         }
     })
 
